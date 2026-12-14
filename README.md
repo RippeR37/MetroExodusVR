@@ -18,6 +18,7 @@ atmosphere, gameplay, and visual quality of the original game.
 
 ## Features
 
+- Compatible with OpenXR runtimes
 - Full 6DoF support.
   - Room scale, standing or seated.
 - Stereo and optimized AER/AFW rendering.
@@ -27,9 +28,16 @@ atmosphere, gameplay, and visual quality of the original game.
 - Manual weapons handling and reloading with custom animations and poses.
 - Support for left-handed players.
 - Many performance optimizations, comfort settings and user experience features.
-  - Foveated Upscaling and Foveated Rendering to name the few.
+  - Fixed and Dynamic Foveated Upscaling and Rendering to name the few.
+- Optional Adaptive Resolution mechanism ensuring smooth gameplay
+- Collisions and physics for hands, weapons and props and physical melee
+- VR-native physical interactions (valves, levers, switches, etc.)
+- Picture-in-Picture style weapon scopes
+- Guides, hints, tutorial cards and help pages for new players
+- Full localization for hints, tutorials, help pages, etc. (all 15 languages).
 - (Experimental) bHaptics support.
 - Auto-update mechanism.
+- Arachnophobia mode (removes some or all spiders)
 
 > [!NOTE]
 > Currently the beta supports only the main campaign. The DLCs will be available
@@ -40,11 +48,11 @@ atmosphere, gameplay, and visual quality of the original game.
 **Currently only Standard Edition of Metro Exodus is supported.** Later support
 for Enhanced Edition has not been decided yet.
 
-| Store | Supported Versions        |
-| ----- | ------------------------- |
-| Steam | `1.0.0.7` (latest)        |
-| Epic  | Work in progress (latest) |
-| GOG   | Work in progress (latest) |
+| Store | Supported Versions  |
+| ----- | ------------------- |
+| Steam | `1.0.0.7` (latest)  |
+| Epic  | `1.0.1.7` (latest)  |
+| GOG   | `1.0.8.39` (latest) |
 
 > [!IMPORTANT]
 > Only legitimate copies of Metro Exodus are supported by this project.
